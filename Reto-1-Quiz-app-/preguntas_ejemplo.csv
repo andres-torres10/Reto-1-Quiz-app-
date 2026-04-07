@@ -1,0 +1,31 @@
+quiz,pregunta,correcta,opcion2,opcion3,opcion4
+Matemáticas,¿Cuánto es 7 x 8?,56,54,48,63
+Matemáticas,¿Cuál es la raíz cuadrada de 144?,12,11,13,14
+Matemáticas,¿Cuántos lados tiene un hexágono?,6,5,7,8
+Matemáticas,¿Cuánto es 15% de 200?,30,25,35,40
+Matemáticas,¿Cuánto es 2 elevado a la 10?,1024,512,2048,256
+Matemáticas,¿Cuánto es la suma de ángulos internos de un triángulo?,180°,90°,270°,360°
+Matemáticas,¿Cuál es el valor de Pi (aprox)?,3.1416,3.1514,3.2416,3.0416
+Matemáticas,¿Cuánto es 25 dividido entre 5?,5,4,6,3
+Matemáticas,¿Cuántos metros tiene un kilómetro?,1000,100,10000,500
+Matemáticas,¿Cuánto es 9 al cuadrado?,81,72,64,91
+Geografía,¿Cuál es la capital de Colombia?,Bogotá,Medellín,Cali,Cartagena
+Geografía,¿Cuál es el río más largo del mundo?,Amazonas,Nilo,Yangtsé,Misisipi
+Geografía,¿Cuántos continentes hay en el mundo?,7,5,6,8
+Geografía,¿En qué continente está Colombia?,América del Sur,América Central,América del Norte,Europa
+Geografía,¿Cuál es el país más grande del mundo?,Rusia,China,Canadá,Estados Unidos
+Geografía,¿Cuál es el desierto más grande del mundo?,Sahara,Kalahari,Gobi,Atacama
+Geografía,¿Cuál es el océano más grande?,Pacífico,Atlántico,Índico,Ártico
+Geografía,¿Cuál es la montaña más alta del mundo?,Everest,K2,Aconcagua,Mont Blanc
+Geografía,¿Cuál es la capital de Francia?,París,Lyon,Burdeos,Marsella
+Geografía,¿Cuál es el país más poblado del mundo?,India,China,Estados Unidos,Indonesia
+Tecnología,¿Qué significa HTML?,HyperText Markup Language,HyperText Machine Language,High Text Markup Language,HyperTool Markup Language
+Tecnología,¿Cuál es el lenguaje de programación más usado en web frontend?,JavaScript,Python,Java,PHP
+Tecnología,¿Qué significa CPU?,Central Processing Unit,Computer Processing Unit,Central Program Unit,Core Processing Unit
+Tecnología,¿Quién fundó Apple?,Steve Jobs y Steve Wozniak,Bill Gates,Mark Zuckerberg,Elon Musk
+Tecnología,¿En qué año se lanzó el primer iPhone?,2007,2005,2009,2010
+Tecnología,¿Qué significa RAM?,Random Access Memory,Read Access Memory,Rapid Access Memory,Remote Access Memory
+Tecnología,¿Cuál es el sistema operativo de Google para móviles?,Android,iOS,Windows Phone,Symbian
+Tecnología,¿Qué lenguaje usa principalmente Android?,Java/Kotlin,Swift,Python,Ruby
+Tecnología,¿Qué significa CSS?,Cascading Style Sheets,Creative Style Sheets,Computer Style Sheets,Cascading Simple Sheets
+Tecnología,¿Cuántos bits tiene un byte?,8,4,16,32
