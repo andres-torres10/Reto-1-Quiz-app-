@@ -1,0 +1,21 @@
+<ion-content class="resultado-content">
+  <div class="resultado-layout">
+    <div class="trofeo">{{ trofeo }}</div>
+    <h2 class="titulo">QUIZ COMPLETADO</h2>
+    <p class="usuario">{{ usuario }}</p>
+
+    <div class="score-card">
+      <p class="score-label">PUNTUACIÓN FINAL</p>
+      <p class="score-num">{{ puntuacion }}</p>
+      <p class="score-max">{{ correctas }} / {{ total }} correctas</p>
+    </div>
+
+    <div class="resumen">
+      <div *ngFor="let r of resultados" class="dot-res"
+           [class.c]="r==='c'" [class.w]="r==='w'" [class.t]="r==='t'"></div>
+    </div>
+
+    <ion-button expand="block" class="btn-ranking" (click)="verRanking()">VER RANKING →</ion-button>
+    <ion-button expand="block" fill="outline" class="btn-otra" (click)="jugarOtraVez()">JUGAR OTRA VEZ</ion-button>
+  </div>
+</ion-content>

@@ -1,0 +1,7 @@
+{
+  "name": "QuizAppBase",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

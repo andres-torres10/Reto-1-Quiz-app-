@@ -1,0 +1,63 @@
+<ion-content class="quiz-content">
+  <div class="quiz-layout" *ngIf="preguntas.length > 0">
+
+    <div class="topbar">
+      <span class="badge-quiz">{{ indice + 1 }} / {{ preguntas.length }}</span>
+      <div class="timer-wrap">
+        <svg viewBox="0 0 68 68" class="timer-svg">
+          <circle cx="34" cy="34" r="28" class="timer-track"/>
+          <circle cx="34" cy="34" r="28" class="timer-arc"
+                  [style.stroke]="colorTiempo"
+                  [style.stroke-dashoffset]="163.36 * (1 - porcentajeTiempo / 100)"/>
+        </svg>
+        <span class="timer-num" [style.color]="colorTiempo">{{ segundos }}</span>
+      </div>
+    </div>
+
+    <div class="score-row">
+      <div>
+        <p class="score-label">PUNTOS</p>
+        <p class="score-val">{{ puntuacion }}</p>
+      </div>
+      <div class="prog-dots">
+        <div *ngFor="let r of resultados" class="dot" [class.c]="r==='c'" [class.w]="r==='w'" [class.t]="r==='t'"></div>
+        <div *ngFor="let _ of preguntas.slice(resultados.length)" class="dot pendiente"></div>
+      </div>
+    </div>
+
+    <div class="q-card">
+      <p class="q-text">{{ preguntaActual.pregunta }}</p>
+    </div>
+
+    <div class="opciones-grid">
+      <button *ngFor="let op of preguntaActual.opciones; let i = index"
+              class="opcion-btn"
+              [class.correcta]="claseOpcion(op) === 'correcta'"
+              [class.incorrecta]="claseOpcion(op) === 'incorrecta'"
+              [disabled]="respondido"
+              (click)="responder(op)">
+        <span class="letra">{{ ['A','B','C','D'][i] }}</span>
+        <span>{{ op }}</span>
+      </button>
+    </div>
+
+    <div *ngIf="feedback" class="feedback"
+         [class.correcto]="feedback.tipo==='correcto'"
+         [class.incorrecto]="feedback.tipo==='incorrecto'"
+         [class.tiempo]="feedback.tipo==='tiempo'">
+      <span class="fb-icon">
+        {{ feedback.tipo === 'correcto' ? '✓' : feedback.tipo === 'incorrecto' ? '✗' : '⏱' }}
+      </span>
+      <div>
+        <p class="fb-titulo">
+          {{ feedback.tipo === 'correcto' ? '¡CORRECTO! +' + feedback.pts + ' pts' :
+             feedback.tipo === 'incorrecto' ? 'INCORRECTO' : 'TIEMPO AGOTADO' }}
+        </p>
+        <p *ngIf="feedback.tipo !== 'correcto'" class="fb-correcta">
+          Correcta: {{ feedback.correcta }}
+        </p>
+      </div>
+    </div>
+
+  </div>
+</ion-content>

@@ -1,0 +1,34 @@
+<ion-content class="home-content">
+  <div class="hero">
+    <div class="logo-dot">●</div>
+    <h1 class="logo-title">QUIZ<br/>ARENA</h1>
+    <p class="logo-sub">DESAFÍA TU CONOCIMIENTO</p>
+  </div>
+
+  <div class="acciones">
+    <ion-button expand="block" class="btn-jugar" (click)="irALogin()">JUGAR →</ion-button>
+    <ion-button expand="block" fill="outline" class="btn-ranking" (click)="verRanking()">📊 VER RANKING</ion-button>
+  </div>
+
+  <!-- Overlay ranking -->
+  <div class="overlay" *ngIf="mostrarRanking" (click)="cerrarRanking()">
+    <div class="ranking-sheet" (click)="$event.stopPropagation()">
+      <div class="sheet-header">
+        <h3>🏆 RANKING</h3>
+        <ion-button fill="clear" size="small" (click)="cerrarRanking()">✕</ion-button>
+      </div>
+      <div class="sheet-body">
+        <div *ngIf="top10.length === 0" class="vacio">Sin resultados aún</div>
+        <div *ngFor="let e of top10; let i = index" class="rank-item"
+             [class.top1]="i===0" [class.top2]="i===1" [class.top3]="i===2">
+          <span class="pos">{{ medalla(i) }}</span>
+          <div class="info">
+            <span class="nombre">{{ e.usuario }}</span>
+            <span class="fecha">{{ e.fecha }}</span>
+          </div>
+          <span class="pts">{{ e.puntuacion }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</ion-content>

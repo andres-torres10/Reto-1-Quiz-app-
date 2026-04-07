@@ -1,0 +1,15 @@
+@import "@ionic/angular/css/core.css";
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+
+:root {
+  --ion-background-color: #080810;
+  --ion-text-color: #eeeef5;
+  --ion-color-primary: #c8ff00;
+  --ion-color-primary-contrast: #000000;
+  --ion-font-family: system-ui, -apple-system, sans-serif;
+}
+
+* { -webkit-tap-highlight-color: transparent; }
+ion-content { --background: #080810; }

@@ -1,0 +1,41 @@
+.resultado-content { --background: #080810; }
+
+.resultado-layout {
+  min-height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; padding: 40px 24px; gap: 16px; text-align: center;
+}
+
+.trofeo { font-size: 72px; animation: trophy-in .6s cubic-bezier(.34,1.56,.64,1); }
+@keyframes trophy-in { from{opacity:0;transform:scale(.3) rotate(-20deg)} to{opacity:1;transform:scale(1) rotate(0)} }
+
+.titulo  { color: #55556e; font-size: 32px; font-weight: 900; letter-spacing: 2px; margin: 0; }
+.usuario { color: #eeeef5; font-size: 22px; font-weight: 600; margin: 0; }
+
+.score-card {
+  background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07);
+  border-radius: 14px; padding: 28px 40px; width: 100%; max-width: 300px;
+}
+.score-label { font-size: 11px; color: #55556e; letter-spacing: 2px; margin: 0 0 8px; }
+.score-num {
+  font-size: 72px; font-weight: 900; margin: 0; line-height: 1;
+  background: linear-gradient(135deg,#c8ff00,#00d4ff);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.score-max { font-size: 12px; color: #55556e; margin: 8px 0 0; }
+
+.resumen { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; max-width: 300px; }
+.dot-res {
+  width: 14px; height: 14px; border-radius: 50%; border: 2px solid transparent;
+  &.c { background: #c8ff00; border-color: #c8ff00; }
+  &.w { background: #ff3d6b; border-color: #ff3d6b; }
+  &.t { background: #55556e; border-color: #55556e; }
+}
+
+.btn-ranking {
+  --background: #c8ff00; --color: #000; --border-radius: 8px;
+  font-size: 16px; font-weight: 700; height: 50px; width: 100%; max-width: 300px;
+}
+.btn-otra {
+  --color: #eeeef5; --border-color: rgba(255,255,255,.15); --border-radius: 8px;
+  height: 46px; width: 100%; max-width: 300px;
+}
